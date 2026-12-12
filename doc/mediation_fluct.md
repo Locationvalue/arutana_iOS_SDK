@@ -4,6 +4,7 @@
 
 Arutana の広告がない広告枠では、Fluct の広告を代わりに表示できます（メディエーション）。
 本項では、Fluct の広告を表示するためにアプリに追加するもの（Fluct アダプターと FluctSDK）と、その設定を示します。
+本項の手順 2 以降には、Arutana SDK の導入手順に追加する作業だけを記載しています。Arutana SDK のほかの手順書で済んでいる場合がある作業には、その旨を書いています。
 
 開発環境に Xcode を使用することを前提とします。
 
@@ -38,17 +39,27 @@ FluctSDK 6.45.1 以降（動作を確認した版: 6.45.1）
 
 ### 導入の流れ
 
-1\. Fluct アダプターを追加します
+1\. Arutana SDK を導入します（導入済みの場合は不要）
 <br>↓<br>
-2\. FluctSDK を追加します
+2\. Fluct アダプターを追加します
 <br>↓<br>
-3\. ビルド設定と Info.plist を設定します
+3\. FluctSDK を追加します
+<br>↓<br>
+4\. ビルド設定と Info.plist を設定します
 
 広告表示の実装（コード）の変更は不要です。
 
-# 1. Fluct アダプターを追加する
+# 1. Arutana SDK を導入する
 
-Arutana SDK（Arutana.xcframework）はこれまでどおり追加してください（Embed & Sign）。
+Fluct の広告は、Arutana のバナー広告・インタースティシャル広告の枠に表示します。Arutana SDK を導入していない場合は、先に次の手順で Arutana SDK を導入し、Arutana の広告を表示できるようにしてください。
+
+- [SDK インストール手順](https://github.com/Locationvalue/arutana_iOS_SDK/blob/main/doc/sdk_install.md)
+- [バナー広告導入手順](https://github.com/Locationvalue/arutana_iOS_SDK/blob/main/doc/banner_ad.md)（バナー広告で Fluct を表示する場合）
+- [モーダル広告導入手順](https://github.com/Locationvalue/arutana_iOS_SDK/blob/main/doc/modal_ad.md)（インタースティシャル広告で Fluct を表示する場合）
+
+Arutana SDK を導入済みで、Arutana の広告を表示できている場合、この手順は不要です。
+
+# 2. Fluct アダプターを追加する
 
 ### ダウンロードする
 
@@ -67,7 +78,7 @@ Fluct アダプターは静的なライブラリです。Arutana.xcframework と
 3\. General タブを選択し、Frameworks, Libraries, and Embedded Content までスクロールしてください
 4\. Arutana-fluct-adapter.xcframework の Embed に Do Not Embed を選択してください
 
-# 2. FluctSDK を追加する
+# 3. FluctSDK を追加する
 
 FluctSDK は、Fluct アダプターには含まれていません。アプリに追加してください。
 
@@ -83,12 +94,12 @@ pod 'FluctSDK', '>= 6.45.1'
 2\. 次の URL を入力し、FluctSDK を追加します。Dependency Rule は 6.45.1 以降になるよう指定してください。
 https://github.com/voyagegroup/FluctSDK-iOS-Swift-Package
 
-Swift Package Manager の場合は、次の章の Other Linker Flags の設定が必要です。
+Swift Package Manager の場合は、手順 4 の Other Linker Flags の設定が必要です。
 
 詳しくは、Fluct のスタートガイドを御覧ください。
 https://voyagegroup.github.io/FluctSDK-Doc/#/fluctsdk-ios/start
 
-# 3. ビルド設定と Info.plist を設定する
+# 4. ビルド設定と Info.plist を設定する
 
 ### Other Linker Flags に -ObjC を追加する
 
@@ -100,7 +111,7 @@ CocoaPods で FluctSDK を追加した場合は、自動で追加されます。
 ### SKAdNetwork と AppTrackingTransparency に対応する
 
 Info.plist に、Fluct が指定する SKAdNetworkItems を追加してください。
-トラッキングの許可を求める場合は、NSUserTrackingUsageDescription を設定してください。
+トラッキングの許可を求める場合は、NSUserTrackingUsageDescription を設定してください。[IDFA を利用した配信実施時の実装方法](https://github.com/Locationvalue/arutana_iOS_SDK/blob/main/doc/idfa.md) に沿って設定済みの場合は不要です。
 
 手順と SKAdNetworkItems の一覧は、Fluct の次のページを御覧ください。
 https://voyagegroup.github.io/FluctSDK-Doc/#/fluctsdk-ios/others/ios14
