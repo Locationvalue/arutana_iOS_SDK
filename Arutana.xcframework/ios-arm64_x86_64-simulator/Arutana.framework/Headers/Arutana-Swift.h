@@ -487,9 +487,9 @@ SWIFT_CLASS_NAMED("ArutanaMediationParams")
 @interface ArutanaMediationParams : NSObject
 /// Arutana の広告枠 ID（locationId）
 @property (nonatomic, readonly, copy) NSString * _Nonnull placementId;
-/// 外部 SDK のグループ ID（YAML の group_id）
+/// 外部 SDK のグループ ID（YAML の ios_group_id）
 @property (nonatomic, readonly, copy) NSString * _Nonnull groupId;
-/// 外部 SDK のユニット ID（YAML の unit_id）
+/// 外部 SDK のユニット ID（YAML の ios_unit_id）
 @property (nonatomic, readonly, copy) NSString * _Nonnull unitId;
 /// Arutana のテストモード（STG 接続）が有効か
 @property (nonatomic, readonly) BOOL isTest;
@@ -1047,9 +1047,9 @@ SWIFT_CLASS_NAMED("ArutanaMediationParams")
 @interface ArutanaMediationParams : NSObject
 /// Arutana の広告枠 ID（locationId）
 @property (nonatomic, readonly, copy) NSString * _Nonnull placementId;
-/// 外部 SDK のグループ ID（YAML の group_id）
+/// 外部 SDK のグループ ID（YAML の ios_group_id）
 @property (nonatomic, readonly, copy) NSString * _Nonnull groupId;
-/// 外部 SDK のユニット ID（YAML の unit_id）
+/// 外部 SDK のユニット ID（YAML の ios_unit_id）
 @property (nonatomic, readonly, copy) NSString * _Nonnull unitId;
 /// Arutana のテストモード（STG 接続）が有効か
 @property (nonatomic, readonly) BOOL isTest;
