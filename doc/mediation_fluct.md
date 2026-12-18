@@ -24,6 +24,8 @@ FluctSDK 6.45.1 以降（動作を確認した版: 6.45.1）
 - Arutana から配信する広告がない
 - アプリに Fluct アダプターと FluctSDK が組み込まれている
 
+広告 ID（IDFA）の利用とトラッキングの許可は、Fluct の広告を表示する条件ではありません（後述の「広告 ID と SKAdNetwork の設定（任意）」を御覧ください）。
+
 次の場合は Fluct の広告を表示せず、これまでどおりの通知をします。
 
 - 通信エラー・オフラインなど、Arutana の広告を取得できなかった場合
@@ -45,9 +47,11 @@ FluctSDK 6.45.1 以降（動作を確認した版: 6.45.1）
 <br>↓<br>
 3\. FluctSDK を追加します
 <br>↓<br>
-4\. ビルド設定と Info.plist を設定します
+4\. ビルド設定と App Store の申告を確認します
 
-広告表示の実装（コード）の変更は不要です。
+必ず行う作業は、手順 1〜4 です。広告表示の実装（コード）の変更は不要です。
+
+トラッキングの許可（IDFA）と SKAdNetwork の設定は任意です。アプリの方針に合わせて、後述の「広告 ID と SKAdNetwork の設定（任意）」で選んでください。
 
 # 1. Arutana SDK を導入する
 
@@ -99,7 +103,7 @@ Swift Package Manager の場合は、手順 4 の Other Linker Flags の設定�
 詳しくは、Fluct のスタートガイドを御覧ください。
 https://voyagegroup.github.io/FluctSDK-Doc/#/fluctsdk-ios/start
 
-# 4. ビルド設定と Info.plist を設定する
+# 4. ビルド設定と App Store の申告を確認する
 
 ### Other Linker Flags に -ObjC を追加する
 
@@ -108,16 +112,37 @@ CocoaPods で FluctSDK を追加した場合は、自動で追加されます。
 
 `-ObjC` がない場合、Arutana SDK が Fluct アダプターを見つけられず、Fluct の広告は表示されません。
 
-### SKAdNetwork と AppTrackingTransparency に対応する
-
-Info.plist に、Fluct が指定する SKAdNetworkItems を追加してください。
-トラッキングの許可を求める場合は、NSUserTrackingUsageDescription を設定してください。[IDFA を利用した配信実施時の実装方法](https://github.com/Locationvalue/arutana_iOS_SDK/blob/main/doc/idfa.md) に沿って設定済みの場合は不要です。
-
-手順と SKAdNetworkItems の一覧は、Fluct の次のページを御覧ください。
-https://voyagegroup.github.io/FluctSDK-Doc/#/fluctsdk-ios/others/ios14
-https://voyagegroup.github.io/FluctSDK-Doc/#/fluctsdk-ios/others/skadnetwork
+### App-Bound Domains を設定しない
 
 App-Bound Domains は設定しないでください（Fluct の指定です）。
+
+### App Store のプライバシーに関する申告
+
+FluctSDK には、プライバシーマニフェスト（PrivacyInfo.xcprivacy）が含まれています。FluctSDK が収集するデータ（端末の ID、広告データ、おおよその位置情報など）が記載されており、Xcode のプライバシーレポート（Organizer でアーカイブを選び、Generate Privacy Report）で確認できます。
+App Store Connect のプライバシーに関する申告には、FluctSDK が収集するデータも含めてください。トラッキングの許可を求めるかどうかに関わらず必要です。
+
+# 広告 ID と SKAdNetwork の設定（任意）
+
+本項の設定は任意です。設定しなくても、Fluct の広告は表示されます。
+
+### トラッキングの許可（IDFA）
+
+FluctSDK は、トラッキングの許可を自分では求めません。アプリがトラッキングの許可を求め、ユーザーが許可した場合だけ、FluctSDK は広告 ID（IDFA）を広告のリクエストに使います。
+
+- 許可を求めない場合: ユーザーがトラッキングを許可していない場合と同じ扱いになります。Fluct の広告は表示されますが、配信される広告が減る場合があります。Info.plist の変更は不要です。
+- 許可を求める場合: Info.plist に NSUserTrackingUsageDescription を設定し、アプリでトラッキングの許可を求めてください。[IDFA を利用した配信実施時の実装方法](https://github.com/Locationvalue/arutana_iOS_SDK/blob/main/doc/idfa.md) に沿って設定済みの場合は不要です。App Store Connect の申告でトラッキングに使うデータを申告し、必要に応じてアプリのプライバシーポリシーや利用者への説明も見直してください。
+
+Fluct の説明は、次のページを御覧ください。
+https://voyagegroup.github.io/FluctSDK-Doc/#/fluctsdk-ios/others/ios14
+
+### SKAdNetwork
+
+SKAdNetworkItems は、Apple の広告計測の仕組み（SKAdNetwork）で、広告経由のアプリのインストールを計測するための設定です。広告 ID（IDFA）は使わず、トラッキングの許可も不要です。
+
+Fluct は、Info.plist に Fluct が指定する SKAdNetworkItems を追加することを推奨しています。追加しない場合も Fluct の広告は表示されますが、アプリのインストールを促す広告が配信されにくくなる場合があります。
+
+SKAdNetworkItems の一覧は、Fluct の次のページを御覧ください。
+https://voyagegroup.github.io/FluctSDK-Doc/#/fluctsdk-ios/others/skadnetwork
 
 # 広告の表示について
 
