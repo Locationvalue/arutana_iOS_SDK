@@ -51,7 +51,7 @@ FluctSDK 6.45.1 以降（動作を確認した版: 6.45.1）
 
 必ず行う作業は、手順 1〜4 です。広告表示の実装（コード）の変更は不要です。
 
-トラッキングの許可（IDFA）と SKAdNetwork の設定は任意です。アプリの方針に合わせて、後述の「広告 ID と SKAdNetwork の設定（任意）」で選んでください。
+トラッキングの許可（IDFA）と SKAdNetwork の設定は任意です。アプリの方針に合わせて、後述の「広告 ID と SKAdNetwork の設定（任意）」で選んでください。IDFA を利用しないアプリは、トラッキングの許可を求めないだけでは IDFA の利用を止められない場合があるので、確認してください。
 
 # 1. Arutana SDK を導入する
 
@@ -127,10 +127,20 @@ App Store Connect のプライバシーに関する申告には、FluctSDK が�
 
 ### トラッキングの許可（IDFA）
 
-FluctSDK は、トラッキングの許可を自分では求めません。アプリがトラッキングの許可を求め、ユーザーが許可した場合だけ、FluctSDK は広告 ID（IDFA）を広告のリクエストに使います。
+FluctSDK は、トラッキングの許可を自分では求めません。iOS 14.5 以降では、アプリがトラッキングの許可を求め、ユーザーが許可した場合だけ、FluctSDK は広告 ID（IDFA）を取得できます。
 
-- 許可を求めない場合: ユーザーがトラッキングを許可していない場合と同じ扱いになります。Fluct の広告は表示されますが、配信される広告が減る場合があります。Info.plist の変更は不要です。
-- 許可を求める場合: Info.plist に NSUserTrackingUsageDescription を設定し、アプリでトラッキングの許可を求めてください。[IDFA を利用した配信実施時の実装方法](https://github.com/Locationvalue/arutana_iOS_SDK/blob/main/doc/idfa.md) に沿って設定済みの場合は不要です。App Store Connect の申告でトラッキングに使うデータを申告し、必要に応じてアプリのプライバシーポリシーや利用者への説明も見直してください。
+IDFA を利用しない場合は、広告を読み込む前に（アプリの起動時など）次のメソッドを呼び、FluctSDK に IDFA を取得・送信させないようにしてください。
+
+```swift
+import FluctSDK
+
+FSSPrivacySettings.setIdfaAllowed(false)
+```
+
+- トラッキングの許可を求めないだけでは、IDFA の利用を止められない場合があります。ATT のない iOS 14.4 以前の端末や、アプリがほかの目的でトラッキングの許可を得ている場合は、FluctSDK が IDFA を取得します。
+- IDFA を利用しない場合は、ユーザーがトラッキングを許可していない場合と同じ扱いになります。Fluct の広告は表示されますが、配信される広告が減る場合があります。Info.plist の変更は不要です。
+
+IDFA を利用する場合は、Info.plist に NSUserTrackingUsageDescription を設定し、アプリでトラッキングの許可を求めてください。[IDFA を利用した配信実施時の実装方法](https://github.com/Locationvalue/arutana_iOS_SDK/blob/main/doc/idfa.md) に沿って設定済みの場合は不要です。App Store Connect の申告でトラッキングに使うデータを申告し、必要に応じてアプリのプライバシーポリシーや利用者への説明も見直してください。
 
 Fluct の説明は、次のページを御覧ください。
 https://voyagegroup.github.io/FluctSDK-Doc/#/fluctsdk-ios/others/ios14
