@@ -158,8 +158,9 @@ https://voyagegroup.github.io/FluctSDK-Doc/#/fluctsdk-ios/others/skadnetwork
 
 ### バナー広告
 
-- Fluct の広告は、`addAdContainerView` で指定した View の上端中央に、320×100 で表示します。広告を配置する View は、幅 320pt・高さ 100pt 以上にしてください。
-- Fluct は、320×100 の枠にも 320×50 の広告を返すことがあります（Fluct の仕様）。その場合は、320×100pt の領域の上下の中央に表示します。
+- Fluct の広告は、Arutana の広告と同じく、`addAdContainerView` で指定した View に収まる最大の大きさに、320:100 の比率を保って拡大・縮小し、上端中央に表示します。View の比率を 320:100 にすると余白なく表示されます。
+- 広告の大きさは読み込み時に決まります。画面の回転などで View の大きさが変わった場合は、`loadRequest()` を呼び直してください。
+- Fluct は、320×100 の枠にも 320×50 の広告を返すことがあります（Fluct の仕様）。その場合は、広告の領域の上下の中央に表示します。
 - `addAdContainerView` で View を指定していない場合は、Fluct の広告を表示しません。
 - Fluct の広告は自動で切り替わりません（ローテーションしません）。広告を更新する場合は、Arutana の広告と同じく `loadRequest()` を呼び直してください。
 
