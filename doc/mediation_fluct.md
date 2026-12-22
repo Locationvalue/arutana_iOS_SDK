@@ -162,7 +162,8 @@ https://voyagegroup.github.io/FluctSDK-Doc/#/fluctsdk-ios/others/skadnetwork
 - 広告の大きさは読み込み時に決まります。画面の回転などで View の大きさが変わった場合は、`loadRequest()` を呼び直してください。
 - Fluct は、320×100 の枠にも 320×50 の広告を返すことがあります（Fluct の仕様）。その場合は、広告の領域の上下の中央に表示します。
 - `addAdContainerView` で View を指定していない場合は、Fluct の広告を表示しません。
-- Fluct の広告は自動で切り替わりません（ローテーションしません）。広告を更新する場合は、Arutana の広告と同じく `loadRequest()` を呼び直してください。
+- Fluct SDK 側で広告のローテーションを行うことはありません。ただし、アドネットワークによっては、タグ側の仕様により一定時間ごとに広告が自動で切り替わる場合があります。
+- 広告を更新する場合は、Arutana の広告と同じく `loadRequest()` を呼び直してください。
 
 ### インタースティシャル広告
 
