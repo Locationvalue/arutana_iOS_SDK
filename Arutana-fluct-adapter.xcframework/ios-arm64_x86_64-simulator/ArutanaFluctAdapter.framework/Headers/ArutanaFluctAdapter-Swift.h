@@ -311,7 +311,8 @@ typedef unsigned int swift_uint4  __attribute__((__ext_vector_type__(4)));
 @class ArutanaMediationParams;
 @protocol ArutanaBannerMediationDelegate;
 @class FSSAdView;
-/// Arutana のバナー枠（320x100）で、Fluct SDK のバナーを表示するアダプター。
+/// Arutana のバナー枠（320:100）で、Fluct SDK のバナーを表示するアダプター。
+/// Arutana の広告と同じく、配置先の View に収まる最大の大きさに、比率を保って拡大・縮小する。
 /// Arutana 本体が広告枠設定の adapter の値（FluctBannerMediationAdapter）から NSClassFromString で生成する。
 SWIFT_CLASS_NAMED("FluctBannerMediationAdapter")
 @interface FluctBannerMediationAdapter : NSObject <ArutanaBannerMediationAdapter, FSSAdViewDelegate>
@@ -660,7 +661,8 @@ typedef unsigned int swift_uint4  __attribute__((__ext_vector_type__(4)));
 @class ArutanaMediationParams;
 @protocol ArutanaBannerMediationDelegate;
 @class FSSAdView;
-/// Arutana のバナー枠（320x100）で、Fluct SDK のバナーを表示するアダプター。
+/// Arutana のバナー枠（320:100）で、Fluct SDK のバナーを表示するアダプター。
+/// Arutana の広告と同じく、配置先の View に収まる最大の大きさに、比率を保って拡大・縮小する。
 /// Arutana 本体が広告枠設定の adapter の値（FluctBannerMediationAdapter）から NSClassFromString で生成する。
 SWIFT_CLASS_NAMED("FluctBannerMediationAdapter")
 @interface FluctBannerMediationAdapter : NSObject <ArutanaBannerMediationAdapter, FSSAdViewDelegate>

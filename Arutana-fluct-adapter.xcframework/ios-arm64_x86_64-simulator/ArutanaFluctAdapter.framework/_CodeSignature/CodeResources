@@ -6,15 +6,15 @@
 	<dict>
 		<key>Headers/ArutanaFluctAdapter-Swift.h</key>
 		<data>
-		gInDI7fysfIyXnmfGI6sexLK5AY=
+		kaiZ/1SIHHj10U8bDtPvDDIWQb4=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Wja13wlxdfH13DiXtRXBUr7x6c4=
+		gbsJFuWW3q5ntxJ9pMV3R+4u74Q=
 		</data>
 		<key>Modules/ArutanaFluctAdapter.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		6D8W/TXEzDQ3Hgli0l4WYALsmPQ=
+		KabFyHUPHY6lHGs9r1nA8Vml1zY=
 		</data>
 		<key>Modules/ArutanaFluctAdapter.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>Modules/ArutanaFluctAdapter.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		cc6eW8tTMF8BCPQd4vprBl/7p8c=
+		f/R+MMyBiQJ17n83XW3KUUoYNK4=
 		</data>
 		<key>Modules/ArutanaFluctAdapter.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Modules/ArutanaFluctAdapter.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Pk/ew7qfqV6ndUWcXz+K9ZBNLYc=
+		3aweC23IkhvOeyfdjRQAGgHkOXM=
 		</data>
 		<key>Modules/ArutanaFluctAdapter.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		6D8W/TXEzDQ3Hgli0l4WYALsmPQ=
+		KabFyHUPHY6lHGs9r1nA8Vml1zY=
 		</data>
 		<key>Modules/ArutanaFluctAdapter.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -42,7 +42,7 @@
 		</data>
 		<key>Modules/ArutanaFluctAdapter.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		qOIjSEFk2SFFu+loyCvfTZwphOc=
+		E3cr0fNYd9jQYRkozPcWwd65LmU=
 		</data>
 		<key>Modules/ArutanaFluctAdapter.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/ArutanaFluctAdapter.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		TC8XSSbwohRkqsNnLqV6WJHZfrw=
+		i0/gR8KEMQ9wcGg9sWzs8p5mW9M=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -63,14 +63,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RacIg8e+XvizYG1qCyTbResRPC+rgGrTwjJBInXlJ3c=
+			U5Xq2KTf0NDuLgYmRaxRm6B2feWUP4hSDR7aIAU9ekA=
 			</data>
 		</dict>
 		<key>Modules/ArutanaFluctAdapter.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QkXRn0G36waUE/c77xDYcqHcFM5njVoatGwwLWnzRuQ=
+			ljBbqZ+2rq8kE03uk9STVaXLHMZOxOtlOh7hb+WfU6E=
 			</data>
 		</dict>
 		<key>Modules/ArutanaFluctAdapter.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -84,7 +84,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			/zhjCRyVjJIYlC3+oEs5LpC414Qgw0koVoj0SXcT4Ds=
+			Le+thTgnMimHgfQXkwid3W0p0OsxOOq2kPC+qy6NGpA=
 			</data>
 		</dict>
 		<key>Modules/ArutanaFluctAdapter.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
@@ -98,14 +98,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xOY+oTBFJ9UONBMZzhUlW1mNlJe/CCKTE4yJUDbF2Hg=
+			bBXhqvWDMIzY9mJplS1z47TzNoA1/kRx5QPuFJ2QhFM=
 			</data>
 		</dict>
 		<key>Modules/ArutanaFluctAdapter.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QkXRn0G36waUE/c77xDYcqHcFM5njVoatGwwLWnzRuQ=
+			ljBbqZ+2rq8kE03uk9STVaXLHMZOxOtlOh7hb+WfU6E=
 			</data>
 		</dict>
 		<key>Modules/ArutanaFluctAdapter.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -119,7 +119,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			m3qvLAxF6xxMqd8yTSDgwB7qw8p7PlG1EuGwFNcUKNA=
+			QIhKmmbbB9dhfiru3UneyC0DxJWFi8VboUGmk7m5sYs=
 			</data>
 		</dict>
 		<key>Modules/ArutanaFluctAdapter.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
@@ -133,7 +133,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RTT/JeycEc41tzE6ZqKZuaTPvsPsdLnEFSV8GiYm/do=
+			2CRWmNBd76RaBQXBzPAL/ouhPXTB6HJp/u1ZFrf5x7Y=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

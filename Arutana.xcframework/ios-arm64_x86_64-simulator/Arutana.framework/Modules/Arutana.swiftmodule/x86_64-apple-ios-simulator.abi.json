@@ -5771,658 +5771,658 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Utils\/InArutunaUtil.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Utils\/InArutunaUtil.swift",
       "kind": "BooleanLiteral",
       "offset": 7016,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Utils\/ArutanaLogger.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Utils\/ArutanaLogger.swift",
       "kind": "StringLiteral",
       "offset": 200,
       "length": 9,
       "value": "\"Arutana\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Utils\/ArutanaLogger.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Utils\/ArutanaLogger.swift",
       "kind": "IntegerLiteral",
       "offset": 307,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Utils\/ArutanaLogger.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Utils\/ArutanaLogger.swift",
       "kind": "IntegerLiteral",
       "offset": 323,
       "length": 4,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Utils\/ArutanaLogger.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Utils\/ArutanaLogger.swift",
       "kind": "IntegerLiteral",
       "offset": 342,
       "length": 7,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Utils\/ArutanaLogger.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Utils\/ArutanaLogger.swift",
       "kind": "IntegerLiteral",
       "offset": 364,
       "length": 5,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Movie\/ArutanaVideoViewController.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Movie\/ArutanaVideoViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 583,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Movie\/ArutanaVideoViewController.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Movie\/ArutanaVideoViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 755,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Movie\/ArutanaVideoViewController.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Movie\/ArutanaVideoViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 1498,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Movie\/ArutanaVideoViewController.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Movie\/ArutanaVideoViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 1542,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Movie\/ArutanaVideoViewController.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Movie\/ArutanaVideoViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 1588,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Utils\/DataManager.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Utils\/DataManager.swift",
       "kind": "StringLiteral",
       "offset": 2226,
       "length": 13,
       "value": "\"setting_key\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Utils\/DataManager.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Utils\/DataManager.swift",
       "kind": "StringLiteral",
       "offset": 2283,
       "length": 19,
       "value": "\"setting_check_key\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Utils\/DataManager.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Utils\/DataManager.swift",
       "kind": "StringLiteral",
       "offset": 2452,
       "length": 20,
       "value": "\"interval_check_key\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Utils\/DataManager.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Utils\/DataManager.swift",
       "kind": "StringLiteral",
       "offset": 2519,
       "length": 14,
       "value": "\"interval_key\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Utils\/DataManager.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Utils\/DataManager.swift",
       "kind": "StringLiteral",
       "offset": 2576,
       "length": 11,
       "value": "\"count_key\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Utils\/DataManager.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Utils\/DataManager.swift",
       "kind": "StringLiteral",
       "offset": 2632,
       "length": 13,
       "value": "\"current_key\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Utils\/DataManager.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Utils\/DataManager.swift",
       "kind": "IntegerLiteral",
       "offset": 3592,
       "length": 4,
       "value": "3600"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Movie\/ArutanaMovieAd.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Movie\/ArutanaMovieAd.swift",
       "kind": "BooleanLiteral",
       "offset": 1225,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Movie\/ArutanaMovieAd.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Movie\/ArutanaMovieAd.swift",
       "kind": "IntegerLiteral",
       "offset": 1409,
       "length": 5,
       "value": "-9999"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Movie\/ArutanaMovieAd.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Movie\/ArutanaMovieAd.swift",
       "kind": "IntegerLiteral",
       "offset": 1451,
       "length": 5,
       "value": "-9999"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Movie\/ArutanaMovieAd.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Movie\/ArutanaMovieAd.swift",
       "kind": "StringLiteral",
       "offset": 1494,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Movie\/ArutanaMovieAd.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Movie\/ArutanaMovieAd.swift",
       "kind": "BooleanLiteral",
       "offset": 1528,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Movie\/ArutanaMovieAd.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Movie\/ArutanaMovieAd.swift",
       "kind": "BooleanLiteral",
       "offset": 1575,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Movie\/ArutanaMovieAd.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Movie\/ArutanaMovieAd.swift",
       "kind": "BooleanLiteral",
       "offset": 1846,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Network\/InArutanaHttpClient.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Network\/InArutanaHttpClient.swift",
       "kind": "IntegerLiteral",
       "offset": 1994,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Network\/InArutanaHttpClient.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Network\/InArutanaHttpClient.swift",
       "kind": "IntegerLiteral",
       "offset": 2020,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Network\/InArutanaHttpClient.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Network\/InArutanaHttpClient.swift",
       "kind": "IntegerLiteral",
       "offset": 2040,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Mediation\/MediationController.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Mediation\/MediationController.swift",
       "kind": "IntegerLiteral",
       "offset": 1161,
       "length": 4,
       "value": "5000"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Mediation\/MediationController.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Mediation\/MediationController.swift",
       "kind": "BooleanLiteral",
       "offset": 2029,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Mediation\/MediationController.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Mediation\/MediationController.swift",
       "kind": "BooleanLiteral",
       "offset": 2060,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Mediation\/MediationController.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Mediation\/MediationController.swift",
       "kind": "BooleanLiteral",
       "offset": 2094,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Mediation\/ArutanaMediationError.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Mediation\/ArutanaMediationError.swift",
       "kind": "IntegerLiteral",
       "offset": 335,
       "length": 7,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Mediation\/ArutanaMediationError.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Mediation\/ArutanaMediationError.swift",
       "kind": "IntegerLiteral",
       "offset": 376,
       "length": 7,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Mediation\/ArutanaMediationError.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Mediation\/ArutanaMediationError.swift",
       "kind": "IntegerLiteral",
       "offset": 486,
       "length": 13,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Mediation\/ArutanaMediationError.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Mediation\/ArutanaMediationError.swift",
       "kind": "IntegerLiteral",
       "offset": 530,
       "length": 5,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Mediation\/ArutanaMediationError.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Mediation\/ArutanaMediationError.swift",
       "kind": "IntegerLiteral",
       "offset": 798,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Mediation\/ArutanaMediationError.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Mediation\/ArutanaMediationError.swift",
       "kind": "StringLiteral",
       "offset": 1247,
       "length": 94,
       "value": "\"ArutanaMediationError(type=\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Mediation\/ArutanaMediationError.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Mediation\/ArutanaMediationError.swift",
       "kind": "StringLiteral",
       "offset": 1291,
       "length": 1,
       "value": "\", networkCode=\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Mediation\/ArutanaMediationError.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Mediation\/ArutanaMediationError.swift",
       "kind": "StringLiteral",
       "offset": 1319,
       "length": 1,
       "value": "\", message=\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Mediation\/ArutanaMediationError.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Mediation\/ArutanaMediationError.swift",
       "kind": "StringLiteral",
       "offset": 1339,
       "length": 1,
       "value": "\")\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Banner\/ArutanaBanner.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Banner\/ArutanaBanner.swift",
       "kind": "StringLiteral",
       "offset": 669,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Banner\/ArutanaBanner.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Banner\/ArutanaBanner.swift",
       "kind": "BooleanLiteral",
       "offset": 741,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Banner\/ArutanaBanner.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Banner\/ArutanaBanner.swift",
       "kind": "BooleanLiteral",
       "offset": 788,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Banner\/ArutanaBanner.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Banner\/ArutanaBanner.swift",
       "kind": "IntegerLiteral",
       "offset": 1186,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Banner\/BannerMediationFallback.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Banner\/BannerMediationFallback.swift",
       "kind": "IntegerLiteral",
       "offset": 1104,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Parts\/InArutanaCloseButton.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Parts\/InArutanaCloseButton.swift",
       "kind": "IntegerLiteral",
       "offset": 177,
       "length": 2,
       "value": "44"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Parts\/InArutanaCloseButton.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Parts\/InArutanaCloseButton.swift",
       "kind": "IntegerLiteral",
       "offset": 206,
       "length": 2,
       "value": "44"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/InArutanaPrivateConstants.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/InArutanaPrivateConstants.swift",
       "kind": "StringLiteral",
       "offset": 153,
       "length": 39,
       "value": "\"ad.dev.arutana.sandbox.spikestudio.jp\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/InArutanaPrivateConstants.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/InArutanaPrivateConstants.swift",
       "kind": "StringLiteral",
       "offset": 239,
       "length": 23,
       "value": "\"ad.stg.ads.arutana.jp\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/InArutanaPrivateConstants.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/InArutanaPrivateConstants.swift",
       "kind": "StringLiteral",
       "offset": 306,
       "length": 19,
       "value": "\"ad.ads.arutana.jp\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/InArutanaPrivateConstants.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/InArutanaPrivateConstants.swift",
       "kind": "StringLiteral",
       "offset": 385,
       "length": 45,
       "value": "\"contents.dev.arutana.sandbox.spikestudio.jp\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/InArutanaPrivateConstants.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/InArutanaPrivateConstants.swift",
       "kind": "StringLiteral",
       "offset": 486,
       "length": 29,
       "value": "\"contents.stg.ads.arutana.jp\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/InArutanaPrivateConstants.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/InArutanaPrivateConstants.swift",
       "kind": "StringLiteral",
       "offset": 567,
       "length": 25,
       "value": "\"contents.ads.arutana.jp\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/InArutanaPrivateConstants.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/InArutanaPrivateConstants.swift",
       "kind": "StringLiteral",
       "offset": 632,
       "length": 8,
       "value": "\"\/v1\/ad\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/InArutanaPrivateConstants.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/InArutanaPrivateConstants.swift",
       "kind": "StringLiteral",
       "offset": 662,
       "length": 8,
       "value": "\"\/v1\/cl\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/InArutanaPrivateConstants.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/InArutanaPrivateConstants.swift",
       "kind": "StringLiteral",
       "offset": 693,
       "length": 9,
       "value": "\"\/v1\/imp\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/InArutanaPrivateConstants.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/InArutanaPrivateConstants.swift",
       "kind": "StringLiteral",
       "offset": 724,
       "length": 8,
       "value": "\"\/v1\/ev\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/InArutanaPrivateConstants.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/InArutanaPrivateConstants.swift",
       "kind": "StringLiteral",
       "offset": 758,
       "length": 4,
       "value": "\"\/1\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/InArutanaPrivateConstants.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/InArutanaPrivateConstants.swift",
       "kind": "StringLiteral",
       "offset": 792,
       "length": 12,
       "value": "\"FULLSCREEN\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/InArutanaPrivateConstants.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/InArutanaPrivateConstants.swift",
       "kind": "StringLiteral",
       "offset": 830,
       "length": 9,
       "value": "\"WEBVIEW\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/InArutanaPrivateConstants.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/InArutanaPrivateConstants.swift",
       "kind": "StringLiteral",
       "offset": 886,
       "length": 34,
       "value": "\"arutana_interstitial_background_\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/ArutanaInterstitial.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/ArutanaInterstitial.swift",
       "kind": "BooleanLiteral",
       "offset": 1172,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/ArutanaInterstitial.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/ArutanaInterstitial.swift",
       "kind": "FloatLiteral",
       "offset": 1322,
       "length": 3,
       "value": "0.7"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/ArutanaInterstitial.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/ArutanaInterstitial.swift",
       "kind": "BooleanLiteral",
       "offset": 1407,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/ArutanaInterstitial.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/ArutanaInterstitial.swift",
       "kind": "BooleanLiteral",
       "offset": 1454,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/ArutanaInterstitial.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/ArutanaInterstitial.swift",
       "kind": "IntegerLiteral",
       "offset": 1555,
       "length": 5,
       "value": "-9999"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/ArutanaInterstitial.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/ArutanaInterstitial.swift",
       "kind": "StringLiteral",
       "offset": 1598,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/ArutanaInterstitial.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/ArutanaInterstitial.swift",
       "kind": "StringLiteral",
       "offset": 2117,
       "length": 20,
       "value": "\"io.dearone.arutana\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/ArutanaInterstitial.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/ArutanaInterstitial.swift",
       "kind": "BooleanLiteral",
       "offset": 2177,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/ArutanaInterstitial.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/ArutanaInterstitial.swift",
       "kind": "IntegerLiteral",
       "offset": 2651,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/ArutanaInterstitial.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/ArutanaInterstitial.swift",
       "kind": "BooleanLiteral",
       "offset": 3136,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/InterstitialMediationFallback.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/InterstitialMediationFallback.swift",
       "kind": "IntegerLiteral",
       "offset": 470,
       "length": 3,
       "value": "300"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/InterstitialMediationFallback.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/InterstitialMediationFallback.swift",
       "kind": "IntegerLiteral",
       "offset": 483,
       "length": 3,
       "value": "250"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/InterstitialMediationFallback.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/InterstitialMediationFallback.swift",
       "kind": "BooleanLiteral",
       "offset": 1329,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/InterstitialMediationFallback.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/InterstitialMediationFallback.swift",
       "kind": "IntegerLiteral",
       "offset": 1582,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/InterstitialMediationFallback.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/InterstitialMediationFallback.swift",
       "kind": "BooleanLiteral",
       "offset": 1959,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/InterstitialMediationFallback.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/InterstitialMediationFallback.swift",
       "kind": "BooleanLiteral",
       "offset": 2005,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Network\/InArutanaResponse.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Network\/InArutanaResponse.swift",
       "kind": "StringLiteral",
       "offset": 254,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Network\/InArutanaResponse.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Network\/InArutanaResponse.swift",
       "kind": "IntegerLiteral",
       "offset": 296,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/InterstitialView.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/InterstitialView.swift",
       "kind": "FloatLiteral",
       "offset": 198,
       "length": 3,
       "value": "0.4"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/InterstitialView.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/InterstitialView.swift",
       "kind": "IntegerLiteral",
-      "offset": 3693,
+      "offset": 4102,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/InterstitialView.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/InterstitialView.swift",
       "kind": "IntegerLiteral",
-      "offset": 3699,
+      "offset": 4108,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/InterstitialView.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/InterstitialView.swift",
       "kind": "IntegerLiteral",
-      "offset": 3709,
+      "offset": 4118,
       "length": 2,
       "value": "64"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/InterstitialView.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/InterstitialView.swift",
       "kind": "IntegerLiteral",
-      "offset": 3721,
+      "offset": 4130,
       "length": 2,
       "value": "64"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/InterstitialView.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/InterstitialView.swift",
       "kind": "IntegerLiteral",
-      "offset": 3818,
+      "offset": 4227,
       "length": 1,
       "value": "8"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/InterstitialView.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/InterstitialView.swift",
       "kind": "IntegerLiteral",
-      "offset": 3859,
+      "offset": 4268,
       "length": 2,
       "value": "22"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/InterstitialView.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/InterstitialView.swift",
       "kind": "IntegerLiteral",
-      "offset": 3902,
+      "offset": 4311,
       "length": 2,
       "value": "32"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/InterstitialView.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/InterstitialView.swift",
       "kind": "IntegerLiteral",
-      "offset": 3953,
+      "offset": 4362,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/Arutana\/Interstitial\/InterstitialView.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/Arutana\/Interstitial\/InterstitialView.swift",
       "kind": "IntegerLiteral",
-      "offset": 3996,
+      "offset": 4405,
       "length": 2,
       "value": "14"
     },
     {
-      "filePath": "\/Users\/oishi\/Library\/Developer\/Xcode\/DerivedData\/Arutana-eejigcftntieweelaxnmwqsdhvcv\/Build\/Intermediates.noindex\/ArchiveIntermediates\/Arutana\/IntermediateBuildFilesPath\/Arutana.build\/Release-iphonesimulator\/Arutana.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/oishi\/Library\/Developer\/Xcode\/DerivedData\/Arutana-gmjhfmhqrgigxobuwemuswppcliz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/Arutana\/IntermediateBuildFilesPath\/Arutana.build\/Release-iphonesimulator\/Arutana.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 759,
       "length": 25,
       "value": "\"InterstitialCloseButton\""
     },
     {
-      "filePath": "\/Users\/oishi\/Library\/Developer\/Xcode\/DerivedData\/Arutana-eejigcftntieweelaxnmwqsdhvcv\/Build\/Intermediates.noindex\/ArchiveIntermediates\/Arutana\/IntermediateBuildFilesPath\/Arutana.build\/Release-iphonesimulator\/Arutana.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/oishi\/Library\/Developer\/Xcode\/DerivedData\/Arutana-gmjhfmhqrgigxobuwemuswppcliz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/Arutana\/IntermediateBuildFilesPath\/Arutana.build\/Release-iphonesimulator\/Arutana.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 924,
       "length": 17,
       "value": "\"VideoViewButton\""
     },
     {
-      "filePath": "\/Users\/oishi\/Library\/Developer\/Xcode\/DerivedData\/Arutana-eejigcftntieweelaxnmwqsdhvcv\/Build\/Intermediates.noindex\/ArchiveIntermediates\/Arutana\/IntermediateBuildFilesPath\/Arutana.build\/Release-iphonesimulator\/Arutana.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/oishi\/Library\/Developer\/Xcode\/DerivedData\/Arutana-gmjhfmhqrgigxobuwemuswppcliz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/Arutana\/IntermediateBuildFilesPath\/Arutana.build\/Release-iphonesimulator\/Arutana.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1074,
       "length": 16,
       "value": "\"VolumeOffImage\""
     },
     {
-      "filePath": "\/Users\/oishi\/Library\/Developer\/Xcode\/DerivedData\/Arutana-eejigcftntieweelaxnmwqsdhvcv\/Build\/Intermediates.noindex\/ArchiveIntermediates\/Arutana\/IntermediateBuildFilesPath\/Arutana.build\/Release-iphonesimulator\/Arutana.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/oishi\/Library\/Developer\/Xcode\/DerivedData\/Arutana-gmjhfmhqrgigxobuwemuswppcliz\/Build\/Intermediates.noindex\/ArchiveIntermediates\/Arutana\/IntermediateBuildFilesPath\/Arutana.build\/Release-iphonesimulator\/Arutana.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1221,
       "length": 15,

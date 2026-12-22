@@ -812,70 +812,70 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/ArutanaFluctAdapter\/FluctBannerMediationAdapter.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/ArutanaFluctAdapter\/FluctBannerMediationAdapter.swift",
       "kind": "IntegerLiteral",
-      "offset": 631,
+      "offset": 785,
       "length": 3,
       "value": "320"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/ArutanaFluctAdapter\/FluctBannerMediationAdapter.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/ArutanaFluctAdapter\/FluctBannerMediationAdapter.swift",
       "kind": "IntegerLiteral",
-      "offset": 644,
+      "offset": 798,
       "length": 3,
       "value": "100"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/ArutanaFluctAdapter\/FluctBannerMediationAdapter.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/ArutanaFluctAdapter\/FluctBannerMediationAdapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 830,
+      "offset": 1560,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/ArutanaFluctAdapter\/FluctBannerMediationAdapter.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/ArutanaFluctAdapter\/FluctBannerMediationAdapter.swift",
       "kind": "BooleanLiteral",
-      "offset": 861,
+      "offset": 1591,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/ArutanaFluctAdapter\/FluctBannerMediationAdapter.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/ArutanaFluctAdapter\/FluctBannerMediationAdapter.swift",
       "kind": "StringLiteral",
-      "offset": 3707,
-      "length": 277,
-      "value": "\"(function(){var s=document.createElement('style');s.textContent='html,body{height:100%;margin:0;padding:0}body{display:flex;flex-direction:column;justify-content:center}';(document.head||document.documentElement).appendChild(s);})();\""
+      "offset": 5001,
+      "length": 346,
+      "value": "\"(function(){if(document.querySelector('body>[style*=\"scale(\"]'))return;var s=document.createElement('style');s.textContent='html,body{height:100%;margin:0;padding:0}body{display:flex;flex-direction:column;justify-content:center}';(document.head||document.documentElement).appendChild(s);})();\""
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/ArutanaFluctAdapter\/FluctInterstitialMediationAdapter.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/ArutanaFluctAdapter\/FluctInterstitialMediationAdapter.swift",
       "kind": "IntegerLiteral",
       "offset": 834,
       "length": 3,
       "value": "300"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/ArutanaFluctAdapter\/FluctInterstitialMediationAdapter.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/ArutanaFluctAdapter\/FluctInterstitialMediationAdapter.swift",
       "kind": "IntegerLiteral",
       "offset": 847,
       "length": 3,
       "value": "250"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/ArutanaFluctAdapter\/FluctInterstitialMediationAdapter.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/ArutanaFluctAdapter\/FluctInterstitialMediationAdapter.swift",
       "kind": "BooleanLiteral",
       "offset": 1039,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/ArutanaFluctAdapter\/FluctInterstitialMediationAdapter.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/ArutanaFluctAdapter\/FluctInterstitialMediationAdapter.swift",
       "kind": "BooleanLiteral",
       "offset": 1070,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/oishi\/Documents\/src\/work\/SpikeStudio\/ad-sdk-ios\/ArutanaFluctAdapter\/FluctAdapterVersion.swift",
+      "filePath": "\/tmp\/claude-502\/s\/391656533977\/scratchpad\/deps\/ios\/ArutanaFluctAdapter\/FluctAdapterVersion.swift",
       "kind": "StringLiteral",
       "offset": 219,
       "length": 7,
