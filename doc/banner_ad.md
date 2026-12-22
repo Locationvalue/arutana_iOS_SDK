@@ -74,6 +74,50 @@
 - Interface Builder で `UIView` をドラッグして、表示したい位置に配置します。
 - `adView` プロパティと `UIView` を接続します。
 
+#### 広告の表示サイズについて
+
+バナー広告の基準サイズは 320×100（pt）です。広告は、`addAdContainerView` で指定した `UIView` に収まる最大の大きさに、縦横比（320:100）を保ったまま拡大・縮小して、中央に表示されます。
+
+- 固定サイズで表示する場合は、`UIView` を幅 320pt・高さ 100pt にしてください。
+- 画面の横幅いっぱいに表示する場合は、次の「横幅いっぱいに表示する」を参照してください。
+- `UIView` の縦横比が 320:100 と異なる場合は、上下または左右に余白ができます。余白には `UIView` の背景色が表示されます。
+
+#### 横幅いっぱいに表示する
+
+`UIView` の幅を画面の横幅に合わせ、高さを「幅 × 100 / 320」にします。高さは端末の画面幅によって変わります（例: 画面幅 390pt の端末では 390×約 122pt）。広告サイズや拡大率を SDK に指定する必要はありません。
+
+Interface Builder で設定する場合は、`UIView` に次の制約を追加します。高さの制約は追加しないでください。
+
+- Leading / Trailing: Safe Area に合わせる（Constant は 0）
+- Aspect Ratio: 320:100
+- Top または Bottom: 表示したい位置に合わせる
+
+コードで設定する場合の例です（画面下部に表示する場合）。`adView` は、あらかじめ画面に追加（`addSubview`）しておいてください。
+
+```objc
+self.adView.translatesAutoresizingMaskIntoConstraints = NO;
+UILayoutGuide *safeArea = self.view.safeAreaLayoutGuide;
+[NSLayoutConstraint activateConstraints:@[
+    [self.adView.leadingAnchor constraintEqualToAnchor:safeArea.leadingAnchor],
+    [self.adView.trailingAnchor constraintEqualToAnchor:safeArea.trailingAnchor],
+    [self.adView.bottomAnchor constraintEqualToAnchor:safeArea.bottomAnchor],
+    [self.adView.heightAnchor constraintEqualToAnchor:self.adView.widthAnchor multiplier:100.0 / 320.0], // 320:100
+]];
+```
+
+```swift
+adView.translatesAutoresizingMaskIntoConstraints = false
+let safeArea = view.safeAreaLayoutGuide
+NSLayoutConstraint.activate([
+    adView.leadingAnchor.constraint(equalTo: safeArea.leadingAnchor),
+    adView.trailingAnchor.constraint(equalTo: safeArea.trailingAnchor),
+    adView.bottomAnchor.constraint(equalTo: safeArea.bottomAnchor),
+    adView.heightAnchor.constraint(equalTo: adView.widthAnchor, multiplier: 100.0 / 320.0), // 320:100
+])
+```
+
+iPad や横向きの画面では、広告の高さも大きくなります。大きくしすぎたくない場合は、`UIView` の幅に上限を設けてください。
+
 ### 3. 広告表示の動作確認
 
 広告の動作を確認するために、以下の条件でアプリを実行してください。
